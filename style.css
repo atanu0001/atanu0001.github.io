@@ -361,6 +361,14 @@ footer {
   grid-template-columns: 1fr;
 }
 
+.Publications .course-list {
+  grid-template-columns: 1fr;
+}
+
+.Publications {
+  margin-bottom: 40px;
+}
+
 .course-card {
   background: #f9f9f9;
   border-radius: 12px;
