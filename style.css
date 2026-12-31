@@ -357,6 +357,10 @@ footer {
   gap: 20px;
 }
 
+.courses .course-list {
+  grid-template-columns: 1fr;
+}
+
 .course-card {
   background: #f9f9f9;
   border-radius: 12px;
